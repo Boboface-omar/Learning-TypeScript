@@ -14,3 +14,8 @@ let tailleTshirt: "S" | "M" | "L";
 
 tailleTshirt = "M"; // ✅ Valide
 // tailleTshirt = "XL"; // ❌ Erreur TypeScript : "XL" n'est pas dans le menu autorisé !
+
+let union: string | number;
+union = 22;
+
+// union = true; // ❌ Erreur TypeScript : Pas de booleen dans les options predefinies
